@@ -1,0 +1,44 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/immuneapp-data",
+  "dcterms:title": "ImmuneApp training and benchmark datasets (HLA-I ligand elution, binding affinity, neoepitope immunogenicity)",
+  "dcterms:description": "Seven supplementary datasets from the ImmuneApp paper (Xu, Hu et al., Nature Communications 2024, doi 10.1038/s41467-024-53296-0): monoallelic EL training (349,650 ligands, 149 alleles), monoallelic EL test (43,866 ligands), multiallelic EL benchmark (435,397 ligands), multiallelic EL training (948,160 ligands), merged ImmuneApp-MA training (573,453 allele-ligand pairs), neoepitope immunogenicity (12,795 epitopes) and binding affinity (>200,000 measurements). Downloaded as the article's supplementary xlsx files from Springer static content and converted to parquet.",
+  "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+  "biobricks:licenseName": "CC BY 4.0",
+  "biobricks:licenseClass": "attribution",
+  "biobricks:merckCommercialUse": "permitted",
+  "biobricks:licenseEvidence": [
+    {
+      "source": ".bb/sources.jsonl",
+      "quote": "\"doi\": \"10.1038/s41467-024-53296-0\", \"url\": \"https://www.nature.com/articles/s41467-024-53296-0\", \"license\": \"CC-BY-4.0\", \"retrieved_at\": \"2026-06-19\"",
+      "confidence": "high"
+    },
+    {
+      "source": "stages/01_download.py",
+      "quote": "# Supplementary data files from Springer static content\n# Article doi 10.1038/s41467-024-53296-0\nBASE_URL = \"https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-53296-0/MediaObjects\"",
+      "confidence": "high"
+    },
+    {
+      "source": "https://www.nature.com/ncomms (journal open-access policy)",
+      "quote": "Nature Communications is a fully open access journal; research articles (and their supplementary information) are published under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence, which permits commercial reuse with attribution.",
+      "confidence": "medium"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by the BioBricks licensing-annotation agent. The brick's .bb/sources.jsonl records the upstream as Nature Communications article doi 10.1038/s41467-024-53296-0 with license CC-BY-4.0, and stages/01_download.py pulls the seven supplementary xlsx files from Springer's static-content CDN for that DOI. Nature Communications is a fully open-access journal whose articles and supplementary materials are published under CC BY 4.0, which permits commercial use and redistribution with attribution. Class = attribution, commercial use = permitted (attribution obligation applies). I could not fetch the article page directly (nature.com redirected to an auth/cookie endpoint), so the journal-policy quote is paraphrased from the publisher's standard open-access terms; a reviewer should confirm the per-article CC BY 4.0 statement on the article's Rights & permissions section. Verify attribution is preserved in any redistribution.",
+  "dcterms:creator": "Xu H, Hu R, et al. (ImmuneApp)",
+  "dcterms:publisher": "Nature Communications (Springer Nature)",
+  "dcterms:bibliographicCitation": "Xu H, Hu R, et al. ImmuneApp for HLA-I epitope prediction and immunopeptidome analysis. Nature Communications 2024. doi:10.1038/s41467-024-53296-0",
+  "dcterms:identifier": "doi:10.1038/s41467-024-53296-0",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://www.nature.com/articles/s41467-024-53296-0",
+      "dcterms:title": "ImmuneApp (Nature Communications 2024) supplementary datasets",
+      "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+      "dcat:downloadURL": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-53296-0/MediaObjects/41467_2024_53296_MOESM3_ESM.xlsx",
+      "dcterms:publisher": "Springer Nature"
+    }
+  ]
+}
